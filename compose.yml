@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  db:
+    image: bitnami/postgresql:latest
+    environment:
+      POSTGRES_USER: postegres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: social-linxs-db
+    ports:
+      - "5432:5432"
+    volumes:
+      - polls-db-data:/bitnami/postgresql
+volumes:
+  polls-db-data:

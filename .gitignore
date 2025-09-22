@@ -7,6 +7,7 @@
 
 # testing
 /coverage
+.coverage
 
 # next.js
 /.next/
@@ -14,6 +15,9 @@
 
 # production
 /build
+dist/
+.turbo
+generated/
 
 # misc
 .DS_Store
